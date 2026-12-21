@@ -1,3 +1,7 @@
+Tired of proxy lists that are dead by morning?
+We sell proxy SOURCES — the pages where fresh proxies get posted — checked every day and sorted by country, port and protocol. Pull your own working proxies, any time.
+https://addgood.dpdns.org/en/proxies?from=form&utm_source=form&utm_medium=site&utm_campaign=github.com%2Fdrsoft-oss%2Fawesome-proxy
+
 <p align="center">
   <a href="https://www.anonymous-proxies.net?utm_source=github&utm_medium=banner&utm_campaign=awesome-proxy" target="_blank" rel="noopener noreferrer">
     <img src="banner.svg" alt="proxybench banner" width="768" />
